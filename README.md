@@ -1,4 +1,5 @@
-# AI-based Log Analyzer for HotStuff: session data
+# 
+AI-based Log Analyzer for Distributed System Protocols: session data
 
 This repository contains the chat sessions from the experiments in the master's thesis
 **"AI-based Log Analyzer for HotStuff"**. The thesis text is not part of this repository.
