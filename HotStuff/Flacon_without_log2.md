@@ -1,5 +1,5 @@
 Prompt:
-I want you to analyze those four logs after considering the relationships and ordering between the events. Give evidence to support your conclusions.
+I want you to analyze those three logs after considering the relationships and ordering between the events. Give evidence to support your conclusions.
 
 The expected ordering is:
 
