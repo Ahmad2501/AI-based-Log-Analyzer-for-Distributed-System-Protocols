@@ -15,6 +15,17 @@ This repository contains **only the exported sessions** (prompts and answers), n
 
 The logs have no wall-clock timestamps, so all comparisons use line order and protocol
 counters (views, consensus IDs, regencies).
+## How to generate the logs
+The logs are not included, but you can generate similar logs yourself. We downloaded the
+implementations of the two protocols from GitHub and ran each of them four times locally
+(on Windows Subsystem for Linux, Ubuntu 20.04), saving the output of each run in a separate log file.
+
+HotStuff (Go): https://github.com/relab/hotstuff. We ran it locally with four replicas and debug
+logging enabled.
+BFT-SMaRt (Java): https://github.com/bftsmart/library. We ran it locally with four replicas and one
+client that submitted 1,000 operations.
+
+Because the executions are not identical, every run gives a different log, and the results of the analyses may differ from ours.
 
 ## AI agents
 
