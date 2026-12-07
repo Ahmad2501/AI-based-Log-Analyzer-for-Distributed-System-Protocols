@@ -13,8 +13,6 @@ This repository contains **only the exported sessions** (prompts and answers), n
 | HotStuff | 4 runs | `HotStuff/` |
 | BFT-SMaRt | 4 runs | `bftsmart/` |
 
-The logs have no wall-clock timestamps, so all comparisons use line order and protocol
-counters (views, consensus IDs, regencies).
 ## How to generate the logs
 The logs are not included, but you can generate similar logs yourself. We downloaded the
 implementations of the two protocols from GitHub and ran each of them four times locally
