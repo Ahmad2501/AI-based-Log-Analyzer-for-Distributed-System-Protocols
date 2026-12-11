@@ -200,3 +200,17 @@ The report is complete in the document (23 sections plus two extra tabs). Now pa
 Scripts are staged in a package folder; writing the run script and README, then running the whole pipeline once on a clean folder to confirm the zip reproduces every count.
 
 [HotStuff Four-Run Log Analysis](https://claude.ai/code/artifact/f35d2aad-1682-4f8c-9b9b-6353d429baeb) is ready. You can edit it, comment on it or share it, and it stays private until you share it. The scripts zip (`hotstuff_log_analysis_scripts.zip`) is attached.
+Second prompt:
+how many tokens have been used in this evaluering/ request?
+Second answer:
+Working on your token question: the session has its own running usage counter, so I'm reading the exact totals from it and splitting them by what used them (Claude's standing instructions, the Docs connector, file/shell work, Claude's own writing). Chart and short explanation next.
+
+The totals and the chart are done. I'm writing up a short plain-language explanation now.
+
+The analysis used about **91 million tokens** in total (the log analysis, the report and the scripts). That is about **17.6 million** once each token is weighted by cost. Re-reading counts at a tenth, saving new text at double, and Claude's writing at five times. The session's own counter prices that at roughly $26. Answering this question has added about 0.8 million weighted tokens so far.
+
+- **Most of it is re-reading.** Only about 2.9 million of the 91 million tokens were new text. The other 88 million (97%) were the same conversation being read again at every step. Re-reading is cheap per token, but it still makes up half of the weighted total.
+- **Claude's own writing is the next biggest cost.** Claude wrote about 1.0 million tokens, roughly half of it thinking. At five times weight, that is about 29% of the total.
+- **The standing instructions are re-read at every step.** The system prompt plus the descriptions of 58 tools come to about 81,000 tokens, roughly a third written instructions and two-thirds tool descriptions. In the last five steps of the analysis, where I can itemise by source, they were the largest single item at about 39%. The next items were Claude's thinking (28%), the summary of earlier work (16%) and the Docs checks (14%).
+- **The conversation was condensed several times.** It was automatically summarised whenever it got too long, reaching about 384,000 tokens before the last time. The saved transcript only goes back to that last summary, so the split by source covers only that recent stretch. The totals and the chart come from the session's own counter and cover the whole analysis.
+- **This question's share.** It is mostly Claude's thinking. It also includes about 0.1 million to re-save the conversation after the overnight break, because the saved copy had expired.
