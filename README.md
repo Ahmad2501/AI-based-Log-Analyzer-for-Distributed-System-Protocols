@@ -1,8 +1,7 @@
-# 
-AI-based Log Analyzer for Distributed System Protocols: session data
+#  AI-based Log Analyzer for Distributed System Protocols: session data
 
 This repository contains the chat sessions from the experiments in the master's thesis
-**"AI-based Log Analyzer for HotStuff"**. The thesis text is not part of this repository.
+**AI-based Log Analyzer for Distributed System Protocols**. The thesis text is not part of this repository.
 
 ## What is here
 
@@ -21,7 +20,7 @@ implementations of the two protocols from GitHub and ran each of them four times
 
 HotStuff (Go): https://github.com/relab/hotstuff. We ran it locally with four replicas and debug
 logging enabled.
-BFT-SMaRt (Java): https://github.com/bftsmart/library. We ran it locally with four replicas and one
+BFT-SMaRt (Java): https://github.com/bft-smart/library. We ran it locally with four replicas and one
 client that submitted 1,000 operations.
 
 Because the executions are not identical, every run gives a different log, and the results of the analyses may differ from ours.
